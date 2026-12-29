@@ -1,0 +1,122 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source "../**/*.blade.php";
+@source "../**/*.js";
+
+@theme {
+    --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+@layer base {
+    body {
+        font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+        background-color: #F8FAFC;
+        color: #0F172A;
+    }
+}
+
+[x-cloak] {
+    display: none !important;
+}
+
+/* Crisp editorial typography for rendered long-form SEO Markdown articles */
+.editorial-prose h1 {
+    font-size: 1.625rem;
+    font-weight: 700;
+    letter-spacing: -0.025em;
+    color: #0F172A;
+    line-height: 1.25;
+    margin-bottom: 1rem;
+}
+
+.editorial-prose h2 {
+    font-size: 1.1875rem;
+    font-weight: 600;
+    letter-spacing: -0.015em;
+    color: #0F172A;
+    border-bottom: 1px solid #E2E8F0;
+    padding-bottom: 0.4rem;
+    margin-top: 2rem;
+    margin-bottom: 0.8rem;
+}
+
+.editorial-prose h3 {
+    font-size: 0.975rem;
+    font-weight: 600;
+    color: #1E293B;
+    margin-top: 1.35rem;
+    margin-bottom: 0.45rem;
+}
+
+.editorial-prose p {
+    font-size: 0.9375rem;
+    line-height: 1.75;
+    color: #334155;
+    margin-bottom: 1rem;
+}
+
+.editorial-prose ul {
+    list-style-type: disc;
+    padding-left: 1.35rem;
+    margin-bottom: 1.1rem;
+}
+
+.editorial-prose ol {
+    list-style-type: decimal;
+    padding-left: 1.35rem;
+    margin-bottom: 1.1rem;
+}
+
+.editorial-prose li {
+    font-size: 0.9375rem;
+    line-height: 1.65;
+    color: #334155;
+    margin-bottom: 0.4rem;
+}
+
+.editorial-prose strong {
+    font-weight: 600;
+    color: #0F172A;
+}
+
+.editorial-prose blockquote {
+    border-left: 2px solid #4F46E5;
+    background-color: #F8FAFC;
+    padding: 0.75rem 1rem;
+    margin: 1.25rem 0;
+    border-radius: 0 0.5rem 0.5rem 0;
+}
+
+.editorial-prose blockquote p {
+    margin-bottom: 0;
+    font-size: 0.875rem;
+    color: #334155;
+}
+
+.editorial-prose code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 0.8125rem;
+    background-color: #F8FAFC;
+    border: 1px solid #E2E8F0;
+    border-radius: 0.25rem;
+    padding: 0.08rem 0.3rem;
+    color: #0F172A;
+}
+
+.editorial-prose pre {
+    background-color: #0F172A;
+    color: #F8FAFC;
+    border-radius: 0.5rem;
+    padding: 1rem 1.15rem;
+    overflow-x: auto;
+    margin: 1.25rem 0;
+}
+
+.editorial-prose pre code {
+    background-color: transparent;
+    border: none;
+    padding: 0;
+    color: inherit;
+}
